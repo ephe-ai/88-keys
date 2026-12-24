@@ -13,17 +13,17 @@ The game came out of one prompt to Claude Opus 5.6 and runs on [three.js](https:
 - No models, no textures, no samples. Everything you see comes from shaders and geometry built at load time, and the music was synthesized in code.
 - HDR rendering with planar reflections, depth of field, motion blur, god rays and bloom.
 - 14 languages, picked from your browser.
-- Works on phones: tap the glowing key.
+- Works on phones: tap anywhere.
 
 ## Controls
 
-| Key | Action |
+| Input | Action |
 |---|---|
-| ↑ ↓ | walk the keys |
-| ← → | black and white keys |
-| Space | leap to the light |
-| Mouse or touch | go to that key |
+| Any key, click or tap | leap to the light |
+| Arrows | roam freely |
 | Enter | skip a film |
+
+Miss a beat or put the controls down and the finger finds the next key on its own.
 
 Add `?lang=en` to force a language: en, tr, es, pt, fr, de, it, ru, ar, hi, zh, ja, ko, id.
 
