@@ -8,7 +8,7 @@ You are a finger. The world is a piano with 88 keys, and each octave is an age o
 
 The game came out of one prompt to Claude Opus 5.6 and runs on [three.js](https://threejs.org). Languages and phone support came with a second one.
 
-- Nine ages to play, nine short films in between, about five minutes.
+- Seven ages to play, a first key and a last key, nine short films, about five minutes.
 - Every landing locks to the beat, so whatever you play sounds like music.
 - No models, no textures, no samples. Everything you see comes from shaders and geometry built at load time, and the music was synthesized in code.
 - HDR rendering with planar reflections, depth of field, motion blur, god rays and bloom.
