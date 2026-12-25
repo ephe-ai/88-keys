@@ -2,7 +2,7 @@
 
 You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth: fire, water, giants, humans, machines, the future, the end.
 
-**Play it: https://devolopereph.github.io/88-keys/**
+**Play it: https://ephe-ai.github.io/88-keys/**
 
 ![88 Keys](og.jpg)
 
